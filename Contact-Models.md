@@ -1,5 +1,4 @@
 
-
 Two contact models are provided in `DynaMechs`. 
 ***
-![dmContactModel](/home/yiping/dmContactModel.png)
+![dmContactModel](http://dynamechs.sourceforge.net/aquarobot.png)
