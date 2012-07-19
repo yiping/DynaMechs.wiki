@@ -1,0 +1,1 @@
+Two contact models are provided in `DynaMechs`. 
