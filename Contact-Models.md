@@ -1,8 +1,8 @@
-Two contact models are provided in `DynaMechs`. 
+Two contact models are provided in `DynaMechs`:
 
-`dmContactModel`
+*  `dmContactModel`
 
-`dmDynamicContactModel`
+*  `dmDynamicContactModel`
 
 ***
 ![dmContactModel](https://github.com/yiping/image-repo/raw/master/dmContactModel.png)
