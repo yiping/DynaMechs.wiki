@@ -15,7 +15,7 @@ And assume that we use `dmDynamicContactModel`. Since the friction coefficient i
 
 ***
 
-A video clip that is associated with the demo can be found [here](file:///home/yiping/yiping_sites/yiping.org/public_html/uneven_terrain_contact_force_spikes.ogv).
+A video clip that is associated with the demo can be found [here](http://www2.ece.ohio-state.edu/~liuy/uneven_terrain_contact_force_spikes.ogv).
 
 ***
 
