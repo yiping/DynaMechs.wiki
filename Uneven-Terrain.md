@@ -15,11 +15,13 @@ And assume that we use `dmDynamicContactModel`. Since the friction coefficient i
 
 ***
 
-A video clip that is associated with the demo can be found [here](http://www2.ece.ohio-state.edu/~liuy/uneven_terrain_contact_force_spikes.ogv).
+A **video clip** of the demo can be found [here](http://www2.ece.ohio-state.edu/~liuy/uneven_terrain_contact_force_spikes.ogv). **Note** in the video, the graphics (like the red contact force arrow) is synchronized with dynamic simulation and is updated every 4 integration steps, so that we don't miss any high frequency changes in the contact force. 
 
-***
+
 
 ![uneven terrain example](https://github.com/yiping/image-repo/blob/master/uneven_sliding.png?raw=true)
+
+***
 
 The spikes in normal and tangential contact forces while sliding down the slope is shown in the figures below. **Note** the box (or the single contact point) is sliding all the time. **Also note** both the normal and contact force curves are plotted in the local terrain patch coordinate system. 
 
