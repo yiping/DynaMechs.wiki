@@ -15,7 +15,7 @@ And assume that we use `dmDynamicContactModel`. Since the friction coefficient i
 
 ***
 
-A **video clip** of the demo can be found [here](http://www2.ece.ohio-state.edu/~liuy/uneven_terrain_contact_force_spikes.ogv). **Note** in the video, the graphics (like the red contact force arrow) is synchronized with dynamic simulation and is updated every 4 integration steps, so that we don't miss any high frequency changes in the contact force. 
+A **video clip** of the demo can be found [here](http://www2.ece.ohio-state.edu/~liuy/uneven_terrain_contact_force_spikes.ogv). **Note** in the video, the graphics (like rendering of the red contact force arrow) is synchronized with dynamic simulation and is updated every 4 integration steps, so that we don't miss any high frequency changes in the contact force. 
 
 
 
