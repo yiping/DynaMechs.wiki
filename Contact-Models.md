@@ -4,6 +4,7 @@ Two contact models are provided in `DynaMechs`:
 
 *  `dmDynamicContactModel`
 
+The major difference between two different models lies in the treatment of sliding: `dmContactModel` resets the **ankle point** (zeros present tangential spring deformation) once it detects the total tangential contact force is outside the friction cone; while `dmDynamicContactModel` keeps track of the tangential spring deformation (which is integrated as a first-order system during simulation) at all time. 
 
 ***
 Here we compare the two different contact models through the following test case:
