@@ -11,7 +11,11 @@ For example, in the following demo, a box (10kg) is dropped onto an uneven terra
 * Ground_Static_Friction_Coeff :         0.16
 * Ground_Kinetic_Friction_Coeff :        0.15 
 
-And assuming we use `dmDynamicContactModel`. Since the friction coefficient is small, the box will automatically start sliding down the slope (going towards the `+X` direction)
+And assume that we use `dmDynamicContactModel`. Since the friction coefficient is small, the box will automatically start sliding down the slope (moving towards the `+X` direction)
+
+***
+
+A video clip that is associated with the demo can be found [here](file:///home/yiping/yiping_sites/yiping.org/public_html/uneven_terrain_contact_force_spikes.ogv).
 
 ***
 
