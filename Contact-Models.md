@@ -30,3 +30,10 @@ Results for `dmContactModel`
 ***
 Results for `dmDynamicContactModel`
 ![dmDynamicContactModel](https://github.com/yiping/image-repo/blob/master/dmDynamiContactModel.png?raw=true)
+
+***
+### Demo: A disc rolling down a slope
+
+![disc rolling downhill](https://github.com/yiping/image-repo/blob/master/disc_demo.png?raw=true)
+
+The video can be found [here](http://www2.ece.ohio-state.edu/~liuy/disc_rolling_downhill.ogv). **Note:** The disc is modeled as a thin cylinder (radius: 0.3m, thickness: 0.04m, weight: 4kg). Each disc surface (top and bottom) has 16 contact points distributed evenly on the circumference. (32 contact points in total). In the video the graphics is updated every 30 integration steps.  
