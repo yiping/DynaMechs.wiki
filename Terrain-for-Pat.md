@@ -2,7 +2,7 @@ Use `dmEnvironment::drawInitSpecial()` instead of `dmEnvironment::drawInit()` wh
 
 Reduce `m_grid_resolution` to get a finer grid.
 
-See this [Commit](https://github.com/yiping/DynaMechs/commit/5e8430009ada307ff20c52820d1684eef71ad572) for more details.
+See this [commit](https://github.com/yiping/DynaMechs/commit/5e8430009ada307ff20c52820d1684eef71ad572) for more details.
 
 ***
 Style 1 (checkerboard patch is 1/4 the size of terrain patch)
